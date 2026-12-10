@@ -1,0 +1,12 @@
+# >>> midnight-press: gizli/yerel dosyalar (asla commit edilmez)
+.env
+.env.*
+*.pem
+*.key
+.root/db.sqlite*
+.root/recordings/
+.root/run/
+.root/observe/
+.root/views/
+.root/profile.yaml
+# <<< midnight-press
